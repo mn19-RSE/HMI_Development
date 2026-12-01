@@ -87,7 +87,7 @@ PURPLE = (100, 0, 255)
 PINK = (255, 0, 255)
 
 # input selections
-input_names = ["OD CUP", "LE CUP", "HE CUP", "OBJ CUP", "IMG CUP", "6", "7", "8", "9", "10", "11", "12"] 
+input_names = ["OD CUP", "LE CUP", "HE CUP", "OBJ CUP", "IMG CUP", "O DEG", "7", "8", "9", "10", "11", "12"] 
 input_xlocations = [750, 610, 360, 290, 245, 10000, 10000, 10000, 10000, 10000, 10000, 10000]
 input_ylocations = [127, 127, 127, 127, 170, 10000, 10000, 10000, 10000, 10000, 10000, 10000]
 
@@ -175,7 +175,7 @@ def set_cup(activeCup):
 
     cup_keys = [
         "ch_odcup_ival", "ch_lecup_ival", "ch_hecup_ival", "ch_objcup_ival",
-        "ch_imgcup_ival", "ch_6cup_ival", "ch_7cup_ival", "ch_8cup_ival",
+        "ch_imgcup_ival", "ch_0deg_ival", "ch_7cup_ival", "ch_8cup_ival",
         "ch_9cup_ival", "ch_10cup_ival", "ch_11cup_ival", "ch_12cup_ival"
     ]
     input_key = cup_keys[activeCup]
