@@ -20,8 +20,8 @@ FILTER_SETTING = 32       # F032
 INPUT_MODE = 0             # G0
 BIAS_MODE = 0              # B0
 # Sampling
-# "standard" = uppercase I, known to work on your instrument
-# "high"     = lowercase i, original RBD high-speed mode
+# "standard" = uppercase I, known to work on python 9103
+# "high"     = lowercase i, original RBD high-speed mode, not working
 SAMPLE_MODE = "standard"
 SAMPLE_RATE = 100          # I0100 or i0100
 # Software averaging
@@ -31,7 +31,7 @@ EMA_ALPHA = 1.0            # 1.0 disables exponential smoothing
 SCREEN_WIDTH = 1480
 SCREEN_HEIGHT = 320
 FPS = 60
-DISPLAY_RANGE_NA = 20000   # Bar graph full scale is +/- this value
+DISPLAY_RANGE_NA = 20000   # Bar graph full scale
 DISPLAY_DECIMALS = 2
 # Network
 UDP_IP = "192.168.42.15"
@@ -182,14 +182,9 @@ def update_measurement(new_values):
 
 pygame.init()
 # Physical screen is portrait
-screen = pygame.display.set_mode(
-    (SCREEN_HEIGHT, SCREEN_WIDTH),
-    pygame.FULLSCREEN
-)
+screen = pygame.display.set_mode((SCREEN_HEIGHT, SCREEN_WIDTH), pygame.FULLSCREEN)
 # Logical canvas is landscape
-canvas = pygame.Surface(
-    (SCREEN_WIDTH, SCREEN_HEIGHT)
-)
+canvas = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT))
 
 pygame.mouse.set_visible(False)
 font_small = pygame.font.SysFont(None, 50)
