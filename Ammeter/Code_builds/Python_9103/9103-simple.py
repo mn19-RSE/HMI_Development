@@ -2,11 +2,11 @@
 import serial
 import time
 
-SERIAL_PORT = "COM4"  # on linux:  "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_AG0L3I63A-if00-port0"
-BAUDRATE = 230400
+SERIAL_PORT = "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_AG0L3I63-if00-port0"  # on linux:  "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_AG0L3I63A-if00-port0"
+BAUDRATE = 57600
 
 OVERSAMPLING = 32             # Digital filter: F032
-SAMPLE_COMMAND = "I0100" # Standard sampling command
+SAMPLE_COMMAND = "I0100" # Standard sampling command ("i" should be for high-speed, but it doesnt work...)
 
 INPUT_MODE = 0                # G0 = Normal input
 BIAS_MODE = 0                 # B0 = Bias off
